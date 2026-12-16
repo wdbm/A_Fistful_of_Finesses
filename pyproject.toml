@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "A_Fistful_of_Finesses"
+dynamic = ["version"]
+description = "Contract Bridge game"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["docopt>=0.6.2", "numpy>=1.23", "pygame>=2.5", "vispy>=0.15"]
+keywords = ["bridge", "cards", "pygame", "vispy"]
+classifiers = [
+    "Topic :: Games/Entertainment :: Board Games",
+    "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+A_Fistful_of_Finesses = "A_Fistful_of_Finesses.__main__:main"
+
+[tool.setuptools]
+packages = ["A_Fistful_of_Finesses"]
+
+[tool.setuptools.dynamic]
+version = {attr = "A_Fistful_of_Finesses.__version__"}
+
+[tool.setuptools.package-data]
+A_Fistful_of_Finesses = ["*.ttf", "COPYING", "players.png"]
