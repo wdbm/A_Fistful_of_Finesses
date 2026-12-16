@@ -6,7 +6,17 @@ Contract Bridge game
 
 ## Setup
 
-Python 3.10 or later and a desktop with OpenGL support are required. From the project directory, create a virtual environment and install the game.
+Python 3.10 or later and a desktop with OpenGL support are required.
+
+### Installation from PyPI
+
+```Bash
+pip3 install A_Fistful_of_Finesses
+```
+
+### Installation from source
+
+From the project directory, create a virtual environment and install the game.
 
 ```Bash
 python3 -m venv .venv
@@ -14,7 +24,17 @@ python3 -m venv .venv
 python -m pip install .
 ```
 
-Run `A_Fistful_of_Finesses` or `python -m A_Fistful_of_Finesses` with the virtual environment active.
+## Usage
+
+Run the game using either of the following commands. If a virtual environment was used for installation, activate it first.
+
+```Bash
+A_Fistful_of_Finesses
+```
+
+```Bash
+python3 -m A_Fistful_of_Finesses
+```
 
 ## Licences and credits
 
